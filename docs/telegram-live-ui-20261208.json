@@ -1,0 +1,46 @@
+{
+  "checked_at_utc": "2026-12-08T01:34:21.120041+00:00",
+  "scope": "real Telegram macOS start and navigation, read-only evidence query",
+  "synthetic_updates_injected": false,
+  "paid_orders_created_during_check": 0,
+  "mobile_client_checked": false,
+  "inbox_states": {
+    "PROCESSED": 16
+  },
+  "outbox_states": {
+    "SENT": 31
+  },
+  "actual_start_processed": true,
+  "callback_acks_sent": 15,
+  "rich_screen_intents_sent": 16,
+  "screen_edits_sent": 15,
+  "distinct_edit_targets": 1,
+  "art_keys_delivered": [
+    "admin",
+    "budget",
+    "catalog",
+    "help",
+    "home"
+  ],
+  "notification_failures": 0,
+  "orders_in_working_database": 0,
+  "active_services": 0,
+  "unconfirmed_pricing_services": 11513,
+  "bot_username": "smmtestupbot",
+  "webhook_disabled": true,
+  "commands_match": true,
+  "description_matches": true,
+  "short_description_matches": true,
+  "command_menu_enabled": true,
+  "visual_observation": "Home, panel selection, SOC-PROOF card, empty employee catalog, admin menu/panels/settings, full SOC-PROOF catalog and service settings, personal currencies/budget, help and return home were visibly checked in the native macOS Telegram client. Cover/text/buttons changed in the same message.",
+  "pricing_models": {
+    "unconfirmed": 11513
+  },
+  "stored_catalog_rows": {
+    "soc_proof": 1394,
+    "one_x_panel": 7603,
+    "prm4u": 1827,
+    "smm_main": 689
+  },
+  "catalog_count_note": "Stored rows include retained unavailable historical services; current live counts are in provider-live-linux-ui-20261208.json."
+}

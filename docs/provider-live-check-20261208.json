@@ -1,0 +1,49 @@
+{
+  "checked_at_utc": "2026-12-07T23:01:40.148708+00:00",
+  "checked_at_local": "2026-12-08T02:01:40.148708+03:00",
+  "scope": "authorized_balance_and_services_only",
+  "orders_created": 0,
+  "mutating_api_actions_called": [],
+  "secrets_and_raw_responses_saved": false,
+  "providers": {
+    "one_x_panel": {
+      "balance": "PASS",
+      "currency": "USD",
+      "services": "PASS",
+      "service_count": 7603
+    },
+    "soc_proof": {
+      "balance": "PASS",
+      "currency": "RUB",
+      "services": "SOCKET_READ_TIMEOUT",
+      "diagnostics": {
+        "http_status": 200,
+        "received_bytes": 248486,
+        "extended_read_timeout_seconds": 60,
+        "elapsed_seconds": 60.56,
+        "identity_encoding_retry": "SOCKET_READ_TIMEOUT"
+      }
+    },
+    "smm_main": {
+      "balance": "PASS",
+      "currency": "USD",
+      "services": "PASS",
+      "service_count": 689
+    },
+    "prm4u": {
+      "balance": "PASS",
+      "currency": "USD",
+      "services": "PASS",
+      "service_count": 1807
+    }
+  },
+  "not_verified": [
+    "add",
+    "status_of_real_orders",
+    "cancel",
+    "refill",
+    "refill_status",
+    "history_api",
+    "SOC-PROOF_1360_field_mapping"
+  ]
+}

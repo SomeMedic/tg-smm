@@ -1,0 +1,11 @@
+[Unit]
+Description=Daily local backup for tg-smm
+
+[Timer]
+OnCalendar=*-*-* 02:15:00 UTC
+Persistent=true
+RandomizedDelaySec=5m
+Unit=tg-smm-backup.service
+
+[Install]
+WantedBy=timers.target

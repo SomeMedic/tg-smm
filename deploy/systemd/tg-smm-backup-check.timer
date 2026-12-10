@@ -1,0 +1,10 @@
+[Unit]
+Description=Hourly tg-smm backup freshness check
+
+[Timer]
+OnBootSec=10m
+OnUnitActiveSec=1h
+Unit=tg-smm-backup-check.service
+
+[Install]
+WantedBy=timers.target

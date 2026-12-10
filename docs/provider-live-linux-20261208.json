@@ -1,0 +1,36 @@
+{
+  "checked_at_utc": "2026-12-07T23:58:54.701125+00:00",
+  "scope": "authorized_balance_and_services_only",
+  "environment": "Linux runtime image tg-smm:soc-proof-verified",
+  "orders_created": 0,
+  "mutating_api_actions_called": [],
+  "secrets_and_raw_responses_saved": false,
+  "providers": {
+    "one_x_panel": {
+      "balance": "PASS",
+      "currency": "USD",
+      "services": "PASS",
+      "service_count": 7603
+    },
+    "soc_proof": {
+      "balance": "PASS",
+      "currency": "RUB",
+      "services": "PASS",
+      "service_count": 1394,
+      "service_1360_present": true
+    },
+    "smm_main": {
+      "balance": "PASS",
+      "currency": "USD",
+      "services": "PASS",
+      "service_count": 689
+    },
+    "prm4u": {
+      "balance": "PASS",
+      "currency": "USD",
+      "services": "PASS",
+      "service_count": 1813
+    }
+  },
+  "application_image": "sha256:fc07a97f0f7c6f7b4bbf103b954f16c4548ca8649f3795cd5cc79e3bfd026be3"
+}

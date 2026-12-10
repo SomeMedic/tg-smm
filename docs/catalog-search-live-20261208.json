@@ -1,0 +1,34 @@
+{
+  "checked_at_utc": "2026-12-08T15:17:27.113825+00:00",
+  "passed": true,
+  "client": "Telegram native macOS",
+  "image_tag": "tg-smm:catalog-search-20261208-r2",
+  "page_size": 5,
+  "checks": [
+    {
+      "scenario": "Global search from main menu after /start",
+      "result": "Search button and prompt visible; checked before compact-page deployment."
+    },
+    {
+      "scenario": "Final image: misspelled query",
+      "query": "телегарм падписчки",
+      "matches": 2228,
+      "pages": 446,
+      "result": "Rendered five service summaries with panel, ID and price, five service buttons, pager and change-query button."
+    },
+    {
+      "scenario": "Final image: next page",
+      "result": "Page 2 / 446 showed services 6 through 10."
+    },
+    {
+      "scenario": "Final image: service card and back",
+      "result": "Service opened with order and back buttons; back restored page 2 / 446 and services 6 through 10."
+    },
+    {
+      "scenario": "Final image: return to home",
+      "result": "Main menu displayed Search services button."
+    }
+  ],
+  "paid_submission": false,
+  "screenshots_exported": false
+}

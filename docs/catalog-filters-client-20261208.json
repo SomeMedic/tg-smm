@@ -1,0 +1,15 @@
+{
+  "checked_at_utc": "2026-12-08T15:36:56.517064+00:00",
+  "client": "Telegram native macOS",
+  "image_tag": "tg-smm:catalog-filters-20261208",
+  "search_result_buttons_visible": true,
+  "native_all_filter_controls_verified": false,
+  "observed": [
+    "Text query подпис rendered results with Фильтры · 0 and Сортировка buttons.",
+    "Filter overview opening requested. Window navigated to other chats before overview could be observed; automation stopped to avoid interfering with user."
+  ],
+  "simulated_sdk_all_controls_verified": true,
+  "sdk_scope": "Real aiogram models, multipart rich edit, ACK first, durable inbox/outbox, TelegramWireSession fake transport; social/type/panel controls, price ascending, card/back and reset. Both price directions additionally covered by PostgreSQL and runtime read-only checks.",
+  "paid_submission": false,
+  "screenshots_exported": false
+}

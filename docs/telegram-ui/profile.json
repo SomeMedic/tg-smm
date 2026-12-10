@@ -1,0 +1,166 @@
+{
+  "profile_version": 1,
+  "updated": "2026-12-08",
+  "bot": {
+    "contexts": [
+      "private"
+    ],
+    "locales": [
+      "ru"
+    ],
+    "primary_locale": "ru",
+    "sdk": "aiogram 3.34.0"
+  },
+  "mandate": {
+    "access": "A4",
+    "change": "M3"
+  },
+  "brand": {
+    "traits": [
+      "calm",
+      "precise",
+      "professional"
+    ],
+    "accent": null,
+    "icon_style": "flat",
+    "avatar": null
+  },
+  "voice": {
+    "address": "formal",
+    "tone": "calm",
+    "person": "impersonal",
+    "exclamations": "rare"
+  },
+  "density": {
+    "max_body_lines": 15,
+    "max_sentences_per_paragraph": 2,
+    "headings": "bold_line",
+    "tables": "when_compared",
+    "long_text": "split"
+  },
+  "keyboard": {
+    "max_actions_per_screen": 8,
+    "max_buttons_per_row": 2,
+    "label_max_chars": 30,
+    "label_form": "verb_object",
+    "nav_row": "last",
+    "back_label": "← Назад",
+    "home_label": "⌂ Главная",
+    "confirm_destructive": true
+  },
+  "emphasis": {
+    "primary_per_screen": 1,
+    "success_on_commit": true,
+    "danger": "after_confirm"
+  },
+  "icons": {
+    "system": "unicode",
+    "eligibility": "none",
+    "pack": null,
+    "in_labels": "leading",
+    "in_body": "none",
+    "max_per_message": 3
+  },
+  "navigation": {
+    "entry": "home_screen",
+    "edit_in_place": true,
+    "max_depth": 3,
+    "menu_button": "commands",
+    "commands": [
+      {
+        "command": "start",
+        "description": "Открыть главное меню"
+      },
+      {
+        "command": "menu",
+        "description": "Вернуться к разделам"
+      },
+      {
+        "command": "help",
+        "description": "Как пользоваться ботом"
+      },
+      {
+        "command": "cancel",
+        "description": "Завершить текущий ввод"
+      }
+    ]
+  },
+  "feedback": {
+    "ack_every_tap": true,
+    "progress": "named_stages",
+    "ai_streaming": "none"
+  },
+  "formats": {
+    "date": "locale",
+    "time": "locale",
+    "number_grouping": "locale",
+    "currency": "locale"
+  },
+  "contracts": {
+    "callback_data": "frozen",
+    "callback_prefix": null,
+    "i18n_keys": "frozen",
+    "deep_links": "frozen",
+    "commands": "frozen"
+  },
+  "sources": {
+    "bot.sdk": "installed .venv aiogram.__version__ and uv.lock; probe guessed dependency minimum",
+    "bot.locales": "Russian application copy, DESIGN.md; probe misidentified CI YAML",
+    "icons.in_body": "catalogs use no emoji",
+    "brand.traits": "DESIGN.md; technical design delegated by user",
+    "mandate": "user explicit full native Telegram redesign and earlier local test bot authorization",
+    "voice.address": "existing Russian UI; professional working context",
+    "keyboard": "native mobile constraints, paginated catalog, explicit financial confirmation",
+    "density": "financial evidence and order fields must remain available",
+    "profile_version": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "updated": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "bot.contexts": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "bot.primary_locale": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "mandate.access": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "mandate.change": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "brand.accent": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "brand.icon_style": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "brand.avatar": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "voice.tone": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "voice.person": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "voice.exclamations": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "density.max_body_lines": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "density.max_sentences_per_paragraph": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "density.headings": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "density.tables": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "density.long_text": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "keyboard.max_actions_per_screen": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "keyboard.max_buttons_per_row": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "keyboard.label_max_chars": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "keyboard.label_form": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "keyboard.nav_row": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "keyboard.back_label": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "keyboard.home_label": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "keyboard.confirm_destructive": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "emphasis.primary_per_screen": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "emphasis.success_on_commit": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "emphasis.danger": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "icons.system": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "icons.eligibility": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "icons.pack": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "icons.in_labels": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "icons.max_per_message": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "navigation.entry": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "navigation.edit_in_place": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "navigation.max_depth": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "navigation.menu_button": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "navigation.commands": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "feedback.ack_every_tap": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "feedback.progress": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "feedback.ai_streaming": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "formats.date": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "formats.time": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "formats.number_grouping": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "formats.currency": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "contracts.callback_data": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "contracts.callback_prefix": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "contracts.i18n_keys": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "contracts.deep_links": "DESIGN.md; explicit technical design choice, 2026-12-08",
+    "contracts.commands": "DESIGN.md; explicit technical design choice, 2026-12-08"
+  }
+}

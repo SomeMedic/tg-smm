@@ -1,0 +1,139 @@
+{
+  "checked_at_utc": "2026-12-08T15:41:59.653587+00:00",
+  "scope": "local_runtime_after_explicit_bot_token_replacement",
+  "production_deployed": false,
+  "telegram": {
+    "checked_at_utc": "2026-12-08T15:41:34.066885+00:00",
+    "telegram": {
+      "authenticated": true,
+      "username": "Jahaqipxuqbwidxtqcevdobot",
+      "token_identity_matches": true,
+      "webhook_configured": false,
+      "pending_updates": 0,
+      "commands_match": true,
+      "menu_type": "commands"
+    },
+    "health": {
+      "healthy": true,
+      "schema_version": "0001",
+      "release": "0.1.0",
+      "recovery_mode": "off",
+      "checks": {
+        "database": true,
+        "schema_current": true,
+        "nonnegative_reservations": true,
+        "polling_heartbeat_fresh": true
+      },
+      "unresolved_operations": 0,
+      "scope": "database_health",
+      "live_provider_acceptance": false
+    },
+    "configured_admins_active": true,
+    "panels": [
+      {
+        "provider": "smm_main",
+        "enabled": true,
+        "connection_state": "CONNECTED"
+      },
+      {
+        "provider": "prm4u",
+        "enabled": true,
+        "connection_state": "CONNECTED"
+      },
+      {
+        "provider": "one_x_panel",
+        "enabled": true,
+        "connection_state": "CONNECTED"
+      },
+      {
+        "provider": "soc_proof",
+        "enabled": true,
+        "connection_state": "CONNECTED"
+      }
+    ],
+    "available_catalog_counts": {
+      "soc_proof": 1394,
+      "smm_main": 689,
+      "prm4u": 1814,
+      "one_x_panel": 7601
+    },
+    "inbox_for_current_bot": {},
+    "outbox_states": {
+      "SENT": 91
+    }
+  },
+  "provider_read_checks": {
+    "checked_at_utc": "2026-12-08T15:41:06.227962+00:00",
+    "all_four_panels_verified": true,
+    "checks": [
+      {
+        "provider": "one_x_panel",
+        "configured": true,
+        "balance_authenticated": true,
+        "currency": "USD",
+        "services_loaded": true,
+        "services_count": 7602
+      },
+      {
+        "provider": "soc_proof",
+        "configured": true,
+        "balance_authenticated": true,
+        "currency": "RUB",
+        "services_loaded": true,
+        "services_count": 1394
+      },
+      {
+        "provider": "smm_main",
+        "configured": true,
+        "balance_authenticated": true,
+        "currency": "USD",
+        "services_loaded": true,
+        "services_count": 689
+      },
+      {
+        "provider": "prm4u",
+        "configured": true,
+        "balance_authenticated": true,
+        "currency": "USD",
+        "services_loaded": true,
+        "services_count": 1814
+      }
+    ]
+  },
+  "containers": {
+    "env_mode": "0o600",
+    "services": {
+      "bot": {
+        "state": "running",
+        "exit_code": 0,
+        "restart_count": 0,
+        "health": "healthy",
+        "token_matches_local_env": true,
+        "image": "sha256:f14d8b6079f7335b7b40a06e3ca68a785e17221ccea6e8598407e8a1a5f8d6ba"
+      },
+      "db": {
+        "state": "running",
+        "exit_code": 0,
+        "restart_count": 0,
+        "health": "healthy",
+        "data_volumes": [
+          "tg-smm_pgdata"
+        ]
+      },
+      "migrate": {
+        "state": "exited",
+        "exit_code": 0,
+        "restart_count": 0,
+        "health": null
+      }
+    },
+    "recent_log_flags": {
+      "traceback": false,
+      "unauthorized": false,
+      "polling_conflict": false,
+      "critical": false
+    }
+  },
+  "native_client_verified_for_new_bot": false,
+  "paid_orders_submitted_during_check": false
+}

@@ -1,0 +1,70 @@
+{
+  "checked_at_utc": "2026-12-07T23:55:03.793326+00:00",
+  "checked_at_local": "2026-12-08T02:55:03.793326+03:00",
+  "scope": "authorized_balance_and_services_only",
+  "orders_created": 0,
+  "mutating_api_actions_called": [],
+  "secrets_and_raw_responses_saved": false,
+  "providers": {
+    "one_x_panel": {
+      "balance": "PASS",
+      "currency": "USD",
+      "services": "PASS",
+      "service_count": 7603
+    },
+    "soc_proof": {
+      "balance": "PASS",
+      "currency": "RUB",
+      "services": "PASS",
+      "service_count": 1394,
+      "service_1360_present": true
+    },
+    "smm_main": {
+      "balance": "PASS",
+      "currency": "USD",
+      "services": "PASS",
+      "service_count": 689
+    },
+    "prm4u": {
+      "balance": "PASS",
+      "currency": "USD",
+      "services": "PASS",
+      "service_count": 1813
+    }
+  },
+  "conclusion": "Balance and complete catalogs passed for all four providers on macOS and the updated Linux runtime image. SOC-PROOF FQDN SNI with authenticated certificate pinning restores complete responses; the underlying network/server cause is not established.",
+  "application_code_changed": true,
+  "network_and_vpn_settings_changed": false,
+  "not_verified": [
+    "add",
+    "status_of_real_orders",
+    "cancel",
+    "refill",
+    "refill_status",
+    "history_api",
+    "SOC-PROOF_1360_field_mapping"
+  ],
+  "before_fix": {
+    "checked_at_utc": "2026-12-07T23:18:20.573085+00:00",
+    "soc_proof_services": "TRANSPORT_TIMEOUT",
+    "physical_interface_read_check": {
+      "balance": "PASS",
+      "currency": "RUB",
+      "services": "TRANSPORT_TIMEOUT",
+      "elapsed_seconds": 13.23
+    }
+  },
+  "environment": "macOS; standard application registry and adapters",
+  "tls_fix": {
+    "source": "app/infra/providers/tls.py",
+    "canonical_hostname_ca_verified_before_http": true,
+    "fqdn_connection_ca_verified": true,
+    "same_leaf_sha256_required_before_http": true,
+    "pin_refreshed_per_new_connection": true,
+    "api_url_and_http_host_unchanged": true,
+    "unauthenticated_probe_sends_http": false,
+    "automatic_http_retry": false,
+    "new_dependencies": false
+  },
+  "linux_check": "provider-live-linux-20261208.json"
+}

@@ -1,0 +1,10 @@
+# Requires Docker Compose >=2.24.4. No restored command gets an egress network.
+services:
+  bot:
+    environment:
+      RECOVERY_MODE: read_only
+    networks: !override [private]
+    restart: "no"
+  migrate:
+    environment:
+      RECOVERY_MODE: read_only

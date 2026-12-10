@@ -1,0 +1,16 @@
+[Unit]
+Description=tg-smm daily verified local PostgreSQL backup
+Requires=docker.service
+After=docker.service
+OnFailure=tg-smm-backup-alert@%n.service
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/tg-smm/current
+Environment=TG_SMM_ENV_FILE=/opt/tg-smm/shared/.env
+UMask=0077
+ExecStart=/usr/bin/python3 /opt/tg-smm/current/deploy/backup.py create --project-directory /opt/tg-smm/current --env-file /opt/tg-smm/shared/.env --project tg-smm --backup-directory /var/backups/tg-smm --keep 3 --max-total-bytes 536870912 --min-free-bytes 5368709120
+TimeoutStartSec=1h
+Nice=10
+IOSchedulingClass=best-effort
+IOSchedulingPriority=7

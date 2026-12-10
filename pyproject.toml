@@ -1,0 +1,32 @@
+[project]
+name = "tg-smm"
+version = "0.1.0"
+description = "Transactional Telegram control plane for four SMM panels"
+requires-python = ">=3.14,<3.15"
+dependencies = ["aiogram>=3.25,<4", "aiohttp>=3.13,<4", "SQLAlchemy[asyncio]>=2.0.46,<2.1", "asyncpg>=0.31,<1", "alembic>=1.18,<2", "pydantic-settings>=2.12,<3", "openpyxl>=3.1.5,<4"]
+[dependency-groups]
+dev = ["pytest>=9,<10", "pytest-asyncio>=1.3,<2", "ruff>=0.14,<1", "mypy>=1.19,<2", "types-openpyxl>=3.1"]
+[project.scripts]
+tg-smm = "app.cli:main"
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+[tool.hatch.build.targets.wheel]
+packages = ["app"]
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+[tool.ruff]
+line-length = 100
+target-version = "py314"
+extend-exclude = [".cache", ".venv", ".omx"]
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
+[tool.ruff.per-file-target-version]
+"deploy/**/*.py" = "py310"
+[tool.mypy]
+python_version = "3.14"
+check_untyped_defs = true
+ignore_missing_imports = true

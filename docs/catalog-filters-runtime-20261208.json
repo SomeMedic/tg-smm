@@ -1,0 +1,230 @@
+{
+  "checked_at_utc": "2026-12-08T15:34:17.562849+00:00",
+  "source": "running_installed_package_read_only_db_query",
+  "services": 11498,
+  "no_writes": true,
+  "price_order_and_unknown_tail_verified": true,
+  "network_counts": {
+    "kick": 72,
+    "youtube": 1034,
+    "telegram": 4772,
+    "other": 702,
+    "tiktok": 907,
+    "twitter": 215,
+    "twitch": 66,
+    "instagram": 1889,
+    "facebook": 1302,
+    "soundcloud": 34,
+    "rumble": 81,
+    "dzen": 17,
+    "rutube": 16,
+    "spotify": 128,
+    "whatsapp": 6,
+    "linkedin": 62,
+    "threads": 38,
+    "vk": 67,
+    "discord": 38,
+    "reddit": 18,
+    "pinterest": 17,
+    "snapchat": 10,
+    "apple_music": 4,
+    "likee": 3
+  },
+  "kind_counts": {
+    "comments": 615,
+    "likes": 1585,
+    "views": 3395,
+    "traffic": 447,
+    "followers": 3674,
+    "bot_starts": 519,
+    "other": 540,
+    "reviews": 15,
+    "reactions": 1358,
+    "shares": 558,
+    "votes": 79,
+    "listens": 173,
+    "saves": 178,
+    "reach": 281,
+    "dislikes": 6
+  },
+  "results": [
+    {
+      "query": "подпис",
+      "selection": {},
+      "matches": 3873,
+      "search_ms": 538.7,
+      "first_prices": [
+        {
+          "price": "10.000000000000",
+          "currency": "USD",
+          "unit": "per_1000_per_run"
+        },
+        {
+          "price": "275.000000000000",
+          "currency": "RUB",
+          "unit": "per_1000_per_run"
+        },
+        {
+          "price": "360.000000000000",
+          "currency": "RUB",
+          "unit": "per_1000_per_run"
+        },
+        {
+          "price": "301.000000000000",
+          "currency": "RUB",
+          "unit": "per_1000_per_run"
+        },
+        {
+          "price": "641.000000000000",
+          "currency": "RUB",
+          "unit": "per_1000_per_run"
+        }
+      ]
+    },
+    {
+      "query": "подпис",
+      "selection": {
+        "network": "telegram"
+      },
+      "matches": 2319,
+      "search_ms": 29.5,
+      "first_prices": [
+        {
+          "price": "1.200000000000",
+          "currency": "USD",
+          "unit": "per_1000_per_run"
+        },
+        {
+          "price": "2.800000000000",
+          "currency": "USD",
+          "unit": "per_1000_per_run"
+        },
+        {
+          "price": "3.300000000000",
+          "currency": "USD",
+          "unit": "per_1000_per_run"
+        },
+        {
+          "price": "3.500000000000",
+          "currency": "USD",
+          "unit": "per_1000_per_run"
+        },
+        {
+          "price": "19.000000000000",
+          "currency": "USD",
+          "unit": "per_1000_per_run"
+        }
+      ]
+    },
+    {
+      "query": "подпис",
+      "selection": {
+        "network": "telegram",
+        "kind": "followers"
+      },
+      "matches": 2227,
+      "search_ms": 24.1,
+      "first_prices": [
+        {
+          "price": "1.200000000000",
+          "currency": "USD",
+          "unit": "per_1000_per_run"
+        },
+        {
+          "price": "2.800000000000",
+          "currency": "USD",
+          "unit": "per_1000_per_run"
+        },
+        {
+          "price": "3.300000000000",
+          "currency": "USD",
+          "unit": "per_1000_per_run"
+        },
+        {
+          "price": "3.500000000000",
+          "currency": "USD",
+          "unit": "per_1000_per_run"
+        },
+        {
+          "price": "19.000000000000",
+          "currency": "USD",
+          "unit": "per_1000_per_run"
+        }
+      ]
+    },
+    {
+      "query": "подпис",
+      "selection": {
+        "network": "telegram",
+        "kind": "followers",
+        "sort": "price_asc"
+      },
+      "matches": 2227,
+      "search_ms": 27.1,
+      "first_prices": [
+        {
+          "price": "58.000000000000",
+          "currency": "RUB",
+          "unit": "per_1000"
+        },
+        {
+          "price": "115.000000000000",
+          "currency": "RUB",
+          "unit": "per_1000"
+        },
+        {
+          "price": "2.400000000000",
+          "currency": "RUB",
+          "unit": "per_1000_per_run"
+        },
+        {
+          "price": "9.000000000000",
+          "currency": "RUB",
+          "unit": "per_1000_per_run"
+        },
+        {
+          "price": "11.000000000000",
+          "currency": "RUB",
+          "unit": "per_1000_per_run"
+        }
+      ]
+    },
+    {
+      "query": "подпис",
+      "selection": {
+        "network": "telegram",
+        "kind": "followers",
+        "sort": "price_desc"
+      },
+      "matches": 2227,
+      "search_ms": 28.3,
+      "first_prices": [
+        {
+          "price": "115.000000000000",
+          "currency": "RUB",
+          "unit": "per_1000"
+        },
+        {
+          "price": "58.000000000000",
+          "currency": "RUB",
+          "unit": "per_1000"
+        },
+        {
+          "price": "15042.000000000000",
+          "currency": "RUB",
+          "unit": "per_1000_per_run"
+        },
+        {
+          "price": "14405.000000000000",
+          "currency": "RUB",
+          "unit": "per_1000_per_run"
+        },
+        {
+          "price": "14250.000000000000",
+          "currency": "RUB",
+          "unit": "per_1000_per_run"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "package": "/app/.venv/lib/python3.14/site-packages/app",
+  "source_files": 49,
+  "assets": 17,
+  "source_and_assets_match": true,
+  "uid": 10001,
+  "env_in_image": false,
+  "image_id": "sha256:f14d8b6079f7335b7b40a06e3ca68a785e17221ccea6e8598407e8a1a5f8d6ba",
+  "tag": "tg-smm:catalog-filters-20261208",
+  "health": {
+    "healthy": true,
+    "schema_version": "0001",
+    "release": "0.1.0",
+    "recovery_mode": "off",
+    "checks": {
+      "database": true,
+      "schema_current": true,
+      "nonnegative_reservations": true,
+      "polling_heartbeat_fresh": true
+    },
+    "unresolved_operations": 0,
+    "scope": "database_health",
+    "live_provider_acceptance": false
+  }
+}

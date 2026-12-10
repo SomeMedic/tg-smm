@@ -1,0 +1,6 @@
+[Unit]
+Description=Operator alert for failed tg-smm backup task %i
+
+[Service]
+Type=oneshot
+ExecStart=/bin/sh /opt/tg-smm/current/deploy/backup-alert.sh %i

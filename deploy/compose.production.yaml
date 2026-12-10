@@ -1,0 +1,6 @@
+# The shared .env is never rewritten by a release. This override pins only code.
+services:
+  migrate:
+    image: ${TG_SMM_DEPLOY_IMAGE:?An immutable deployment image is required}
+  bot:
+    image: ${TG_SMM_DEPLOY_IMAGE:?An immutable deployment image is required}
